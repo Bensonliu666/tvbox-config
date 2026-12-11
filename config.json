@@ -135,11 +135,11 @@
 {"key": "爱听音乐", "name": "🎵┃爱听音乐┃PY", "type": 3, "api": "./PY/爱听音乐.py", "searchable": 1,"quickSearch": 1,"filterable": 0,"changeable": 1}, 
 {"key": "TVB云播", "name": "🎬┃TVB云播┃PY", "type": 3, "api": "./PY/TVB云播.py", "searchable": 1,"quickSearch": 1,"filterable": 0,"changeable": 1}, 
   
-{"key": "哔哩视频", "name": "📺┃哔哩视频┃PY", "type": 3, "api": "./PY/哔哩视频.py", "searchable": 1,"quickSearch": 1,"filterable": 0,"changeable": 1},  
-{"key": "优酷视频", "name": "📺┃优酷视频┃PY", "type": 3, "api": "./PY/优酷视频.py", "searchable": 1,"quickSearch": 1,"filterable": 0,"changeable": 1},
-{"key": "爱奇奇艺", "name": "📺┃爱奇艺┃PY", "type": 3, "api": "./PY/爱奇艺.py", "searchable": 1,"quickSearch": 1,"filterable": 0,"changeable": 1},
-{"key": "腾讯视频", "name": "📺┃腾讯视频┃PY", "type": 3, "api": "./PY/腾讯视频.py", "searchable": 1,"quickSearch": 1,"filterable": 0,"changeable": 1},
-{"key": "芒果视频", "name": "📺┃芒果视频┃PY", "type": 3, "api": "./PY/芒果视频.py", "searchable": 1,"quickSearch": 1,"filterable": 0,"changeable": 1}, 
+{"key": "哔哩视频1", "name": "📺┃哔哩视频┃PY", "type": 3, "api": "./PY/哔哩视频.py", "searchable": 1,"quickSearch": 1,"filterable": 0,"changeable": 1},  
+{"key": "优酷视频1", "name": "📺┃优酷视频┃PY", "type": 3, "api": "./PY/优酷视频.py", "searchable": 1,"quickSearch": 1,"filterable": 0,"changeable": 1},
+{"key": "爱奇奇艺1", "name": "📺┃爱奇艺┃PY", "type": 3, "api": "./PY/爱奇艺.py", "searchable": 1,"quickSearch": 1,"filterable": 0,"changeable": 1},
+{"key": "腾讯视频1", "name": "📺┃腾讯视频┃PY", "type": 3, "api": "./PY/腾讯视频.py", "searchable": 1,"quickSearch": 1,"filterable": 0,"changeable": 1},
+{"key": "芒果视频1", "name": "📺┃芒果视频┃PY", "type": 3, "api": "./PY/芒果视频.py", "searchable": 1,"quickSearch": 1,"filterable": 0,"changeable": 1}, 
 
 
 
@@ -308,7 +308,7 @@
 {"name":"海外看","hosts":["haiwaikan"],"regex":["8.16","8.1748","10.0099","10.3333","10.85","12.33","16.0599"]},
 {"name":"索尼","hosts":["suonizy"],"regex":["15.1666","15.2666","#EXTINF.*?\\s+.*?original.*?\\.ts\\s+","16.3333","15.266667"]},
 {"name":"星星","hosts":["aws.ulivetv.net"],"regex":["#EXT-X-DISCONTINUITY\\r*\\n*#EXTINF:8,[\\s\\S]*?#EXT-X-DISCONTINUITY"]},
-{"name":"量子广告","hosts":["vip.lz*","hd.lz*",".cdnlz",".cdnlz*","vip.lz","hd.lz","v.cdnlz","yzzy1.play"],"regex":["#EXTINF.*?\\s+[a-z0-9]{18,}\\.ts","[a-z0-9]{18,}\\.ts\\s+","#EXT-X-DISCONTINUITY\\r*\\n*#EXTINF.*?\\s+[a-z0-9]{18,}\\.ts[\\s\\S]*?#EXT-X-DISCONTINUITY","18.5333","19.52","18.6666"]},
+{"name":"量子广告","hosts":["vip.lz*","hd.lz*",".cdnlz",".cdnlz*","vip.lz","hd.lz","v.cdnlz","yzzy1.play"],"regex":["#EXTINF.*?\\s+[a-z0-9]{18}\\.ts","[a-z0-9]{18}\\.ts\\s+","#EXT-X-DISCONTINUITY\\r*\\n*#EXTINF.*?\\s+[a-z0-9]{18}\\.ts[\\s\\S]*?#EXT-X-DISCONTINUITY","18.5333","19.52","18.6666"]},
 {"name":"非凡广告","hosts":["vip.ffzy","hd.ffzy",".ffzy*","super.ffzy","super.ffzy*","svipsvip.ffzy","*.ffzy*"],"regex":["#EXT-X-DISCONTINUITY(?:\n.*?){8}\n#EXT-X-DISCONTINUITY","#EXT-X-DISCONTINUITY(?:\n(?!#EXT-X-DISCONTINUITY).*){10}\n#EXT-X-DISCONTINUITY"]},
 {"name":"qihubf","hosts":["qihubf"],"regex":["#EXT-X-DISCONTINUITY\\r*\\n*#EXT-X-KEY:METHOD=NONE\\r*\\n*#EXTINF:2,[\\s\\S]*?#EXT-X-DISCONTINUITY\\r*\\n*#EXT-X-KEY:METHOD=AES-128","#EXT-X-DISCONTINUITY\\r*\\n*#EXT-X-KEY:METHOD=NONE\\r*\\n*#EXTINF:2,[\\s\\S]*?#EXT-X-DISCONTINUITY"]},
 {"name":"快看广告","hosts":["kuaikan"],"regex":["#EXT-X-DISCONTINUITY\\r*\\n*#EXT-X-KEY:METHOD=NONE\\r*\\n*#EXTINF:.*?,[\\s\\S]*?#EXT-X-DISCONTINUITY","20.123","20.167","#EXT-X-DISCONTINUITY\\r*\\n*((?!#EXT-X-DISCONTINUITY)[\\s\\S])*?#EXT-X-KEY:METHOD((?!#EXT-X-DISCONTINUITY)[\\s\\S])*?#EXT-X-DISCONTINUITY"]},
