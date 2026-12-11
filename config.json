@@ -25,6 +25,7 @@
 {"key":"蛋蛋魔法","name":"影视•蛋蛋魔法[直连]","type":1,"api":"https://ddmf.net/api.php/provide/vod/?ac=list","searchable":1,"quickSearch":1,"filterable":1,"playerType":2},
   
 
+{"key":"ncat_js","name":"🎬┃网飞猫┃JS","type":3,"api":"./lib/drpy2.min.js","searchable":1,"quickSearch":1,"changeable":0,"filterable":0,"ext":"./js/网飞猫.js"}
 
 {"key":"drpy_js_电影港","name":"电影港[js]","type":3,"api":"./lib/drpy2.min.js","searchable":1,"quickSearch":1,"changeable":1,"playerType":1,"timeout":30,"ext":"./js/dygang.js"},
 {"key":"drpy_js_xb6v","name":"新版6v[js]","type":3,"api":"./lib/drpy2.min.js","searchable":1,"quickSearch":1,"changeable":1,"playerType":1,"timeout":30,"ext":"./js/xb6v.js"},
