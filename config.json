@@ -36,6 +36,8 @@
 {"key":"88","name":"⚽88┃看球","type":3,"api":"csp_Sir88Guard","timeout":10,"searchable":0,"changeable":0,"style":{"type":"list"},"jar":"./jar/fan.txt"},
 {"key":"看球","name":"⚽看球┃直播","type":3,"api":"csp_KanqiuGuard","timeout":10,"searchable":0,"changeable":0,"style":{"type":"list"},"jar":"./jar/fan.txt"},
 
+{"key":"TGYunPanLocal","name":"TG频道搜索","type":3,"api":"csp_TGYunPanLocal","timeout":120,"ext":{"token":"./lib/token.json","json":"./json/tgsearch.json","keywords":"名称,片名,推荐","tgsearch_url":"http://127.0.0.1:10199","tgsearch_media_url":"http://127.0.0.1:10199","channellist":"oneonefivewpfx,hao115,guaguale115,Channel_Shares_115,dianyingshare,XiangxiuNB,yunpanpan,kuakeyun,zaihuayun,Quark_Movies,vip115hot,yunpanshare,shareAliyun,ikiviyyp,alyp_1,quanziyuanshe","proxy":"proxy","danmu":true},"jar":"./jar/pg_spider.jar"},
+{"key":"TGYunPan","name":"TG群组搜索","type":3,"api":"csp_TGYunPan","timeout":120,"ext":{"token":"./lib/token.json","json":"./json/tgsearch.json","keywords":"名称,片名,推荐","tgsearch_url":"http://127.0.0.1:10199","tgsearch_media_url":"http://127.0.0.1:10199","channellist":"alypzyhzq|1000,Mbox115|1000,shares_115|1000,Quark_Share_Channel|1000,Aliyundrive_Share_Channel|1000,wanwansubchat|1000","proxy":"noproxy","danmu":true},"jar":"./jar/pg_spider.jar"},
 
 {"key":"fyyy","name":"飞宇影院","type":3,"api":"csp_XBPQ","searchable":1,"quickSearch":1,"changeable":1,"filterable":1,"header":{"User-Agent":"Mozilla/5.0(WindowsNT10.0;Win64;x64)AppleWebKit/537.36(KHTML,likeGecko)Chrome/136.0.0.0Safari/537.36Edg/136.0.0.0"},"ext":{"分类url":"http://ntfeiyu.com/nt/{cateId}/area/{area}/by/{by}/class/{class}/lang/{lang}/page/{catePg}/year/{year}.html","分类":"电影$1#电视剧$2#综艺$3#动漫$4"}},
 {"key":"1905","name":"1905•影视","type":3,"api":"csp_Web1905","searchable":1,"quickSearch":0,"filterable":0},
@@ -286,7 +288,7 @@
 {"key":"Jable","name":"Jable","type":3,"api":"csp_Jable","searchable":1,"recordable":0,"style":{"type":"rect","ratio":1.77},"jar":"./jar/pg_spider.jar"},
 {"key":"MissAV","name":"MissAV","type":3,"api":"csp_Miss","searchable":1,"recordable":0,"style":{"type":"rect","ratio":1.78},"jar":"./jar/pg_spider.jar"},
 {"key":"Hanime","name":"Hanime","type":3,"api":"csp_Hanime","searchable":1,"recordable":0,"style":{"type":"rect","ratio":0.68},"jar":"./jar/pg_spider.jar"},
-  
+
 {"key":"drpy_js_ss直播","name":"ss直播","type":3,"api":"./js/ss直播.js","timeout":30},
 {"key":"drpy_js_玩偶姐姐","name":"玩偶姐姐","type":3,"api":"./js/玩偶姐姐.js"},
 {"key":"drpy_js_朱古力","name":"朱古力","type":3,"api":"./js/朱古力.js"},
@@ -294,7 +296,7 @@
 {"key":"drpy_js_91porn","name":"91porn","type":3,"api":"./js/91porn.js","searchable":1,"quickSearch":1,"changeable":1,"timeout":60},
 {"key":"drpy_js_xvideos","name":"Xvideos","type":3,"api":"./js/xvideos.js","searchable":1,"quickSearch":1,"changeable":1,"timeout":60},
 {"key":"drpy_js_pornhub","name":"Pornhub","type":3,"api":"./js/pornhub.js","searchable":1,"quickSearch":1,"changeable":1,"timeout":60},
-  
+
 {"key":"py_久久瑟瑟","name":"久久瑟瑟","type":3,"api":"./PY/久久瑟瑟.py","searchable":1,"quickSearch":1,"changeable":1,"timeout":60},
 {"key":"py_R星精选","name":"R星精选","type":3,"api":"./PY/R星精选.py","searchable":1,"quickSearch":1,"changeable":1,"timeout":60},
 {"key":"py_ts7v","name":"ts7v","type":3,"api":"./PY/ts7v.py","searchable":1,"quickSearch":1,"changeable":1,"timeout":60},
