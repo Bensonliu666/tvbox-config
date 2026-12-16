@@ -161,7 +161,7 @@
 {"key":"xkyk_4k_pan","name":"影视•星光4K[直连]","type":1,"api":"https://xkykmovie.com/api/maccms","searchable":1,"quickSearch":1,"filterable":1,"changeable":1,"categories":["电影","电视剧","动漫","综艺","纪录片"]},
 {"key":"juliang","name":"影视•巨量","type":1,"api":"https://api.juliang.live/api/provide/vod/","searchable":1,"quickSearch":1,"filterable":1,"changeable":1},
 {"key":"wujin","name":"影视•无尽","type":1,"api":"https://api.wujinapi.com/api.php/provide/vod/","searchable":1,"quickSearch":1,"filterable":1,"changeable":1},
-{"key":"modu","name":"影视•魔都","type":1,"api":"https://caiji.moduapi.cc/api.php/provide/vod/","searchable":1,"quickSearch":1,"filterable":1,"changeable":1}
+{"key":"modu","name":"影视•魔都","type":1,"api":"https://caiji.moduapi.cc/api.php/provide/vod/","searchable":1,"quickSearch":1,"filterable":1,"changeable":1},
 
 
 
