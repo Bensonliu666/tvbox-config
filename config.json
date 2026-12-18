@@ -76,12 +76,8 @@
 {"key":"haokongbu","name":"好恐怖","type":3,"api":"csp_XBPQ","searchable":1,"quickSearch":1,"filterable":1,"timeout":60,"ext":"./json/好恐怖.json","jar":"./jar/XBPQ_upgraded.jar"},
 {"key":"VidHub","name":"VidHub","type":3,"api":"csp_XBPQ","searchable":1,"quickSearch":1,"filterable":1,"timeout":60,"ext":"./json/VidHub.json","jar":"./jar/XBPQ_upgraded.jar"},
 
-{"key":"drpy_js_360影视","name":"官源•360","type":3,"api":"./lib/drpy2.min.js","ext":"./js/360影视.js"},
-{"key":"drpy_js_360影视","name":"官源•360","type":3,"api":"./lib/drpy2.min.js","ext":"./js/360影视.js"},
-{"key":"drpy_js_360影视","name":"官源•360","type":3,"api":"./lib/drpy2.min.js","ext":"./js/360影视.js"},
-{"key":"drpy_js_360影视","name":"官源•360","type":3,"api":"./lib/drpy2.min.js","ext":"./js/360影视.js"},
   
-  {"key":"drpy_js_酷云77","name":"影视•酷云77[js]","type":3,"api":"./lib/drpy2.min.js","ext":"./js/酷云77.js"},
+{"key":"drpy_js_酷云77","name":"影视•酷云77[js]","type":3,"api":"./lib/drpy2.min.js","ext":"./js/酷云77.js"},
 {"key":"drpy_js_快看","name":"影视•快看[js]","type":3,"api":"./lib/drpy2.min.js","ext":"./js/快看.js"},
 {"key":"drpy_js_爱看","name":"影视•爱看[js]","type":3,"api":"./lib/drpy2.min.js","ext":"./js/爱看.js"},
 {"key":"drpy_js_两个BT","name":"影视•两个BT[js]","type":3,"api":"./lib/drpy2.min.js","ext":"./js/两个BT.js"},
