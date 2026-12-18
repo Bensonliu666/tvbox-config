@@ -1,0 +1,21 @@
+var rule = {
+    title: "子子影视",
+    host: "https://www.ziziys.com",
+    url: "/list/fyclass/page/fypage.html",
+    searchUrl: "/index.php/ajax/suggest?mid=1&wd=**&limit=50",
+    searchable: 2,
+    quickSearch: 0,
+    filterable: 0,
+    class_parse: "",
+    play_parse: true,
+    lazy: "js:\n\t\tvar html = JSON.parse(request(input).match(/r player_.*?=(.*?)</)[1]);\n\t\tvar url = html.url;\n\t\tif (html.encrypt == \"1\") {\n\t\t\turl = unescape(url)\n\t\t} else if (html.encrypt == \"2\") {\n\t\t\turl = unescape(base64Decode(url))\n\t\t}\n\t\tif (/m3u8|mp4/.test(url)) {\n\t\t\tinput = url\n\t\t} else {\n\t\t\tinput\n\t\t}\n\t",
+    limit: 6,
+    "推荐": ".module-list;.module-items&&.module-item;a&&title;img&&data-src;.module-item-text&&Text;a&&href",
+    double: true,
+    "一级": ".module-items .module-item;a&&title;img&&data-src;.module-item-text&&Text;a&&href",
+    "二级": { title: "h1&&Text;.tag-link&&Text", img: ".module-item-pic&&img&&data-src", desc: ".video-info-items:eq(6)&&Text;;;.video-info-actor:eq(1)&&Text;.video-info-actor:eq(0)&&Text", content: ".vod_content&&Text", tabs: ".module-tab-item", lists: ".scroll-box-y:eq(#id) a" },
+    "搜索": "json:list;name;pic;;id",
+    class_name: "动漫片&恐怖片&历史传记片&战争片&武侠古装&记录片&灾难片&音乐歌舞&国产剧&美剧&日韩剧&泰剧&国漫&日漫&欧美动漫",
+    class_url: "23&24&25&26&28&29&30&31&13&14&15&16&20&21&22",
+    detailUrl: "/vdetail/fyid.html"
+};
