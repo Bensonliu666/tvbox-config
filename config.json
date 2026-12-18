@@ -97,15 +97,6 @@
 {"key":"drpy_js_吼吼[V2]","name":"影视•吼吼[V2]","type":3,"api":"./lib/drpy2.min.js","ext":"./js/drpy2/吼吼[V2].js"},
 {"key":"drpy_js_影探[V2]","name":"影视•影探[V2]","type":3,"api":"./lib/drpy2.min.js","ext":"./js/drpy2/影探[V2].js"},
 {"key":"drpy_js_思古影视[V2]","name":"影视•思古影视[V2]","type":3,"api":"./lib/drpy2.min.js","ext":"./js/drpy2/思古影视[V2].js"},
-
-  
-{"key":"drpy_js_快看","name":"影视•快看[js]","type":3,"api":"./lib/drpy2.min.js","ext":"./js/drpy2/快看.js"},
-{"key":"drpy_js_量子资源","name":"影视•量子资源[js]","type":3,"api":"./lib/drpy2.min.js","ext":"./js/drpy2/量子资源.js"},
-{"key":"drpy_js_539影视","name":"影视•539影视[js]","type":3,"api":"./lib/drpy2.min.js","ext":"./js/drpy2/539影视.js"},
-{"key":"drpy_js_567电影院","name":"影视•567电影院[js]","type":3,"api":"./lib/drpy2.min.js","ext":"./js/drpy2/567电影院.js"},
-
-{"key":"drpy_js_美益达[V2]","name":"影视•美益达[V2]","type":3,"api":"./lib/drpy2.min.js","ext":"./js/drpy2/美益达[V2].js"},
-{"key":"drpy_js_ikanbot3","name":"影视•爱看机器人3[js]","type":3,"api":"./lib/drpy2.min.js","ext":"./js/drpy2/ikanbot3.js","searchable":1,"quickSearch":1,"changeable":1},
 {"key":"drpy_js_139影视","name":"影视•139影视[js]","type":3,"api":"./lib/drpy2.min.js","ext":"./js/drpy2/139影视.js"},
 {"key":"drpy_js_8号影院","name":"影视•8号影院[js]","type":3,"api":"./lib/drpy2.min.js","ext":"./js/drpy2/8号影院.js"},
 {"key":"drpy_js_被窝电影","name":"影视•被窝电影[js]","type":3,"api":"./lib/drpy2.min.js","ext":"./js/drpy2/被窝电影.js"},
@@ -115,7 +106,6 @@
 {"key":"drpy_js_花猫TV","name":"影视•花猫TV[js]","type":3,"api":"./lib/drpy2.min.js","ext":"./js/drpy2/花猫TV.js"},
 {"key":"drpy_js_美剧网","name":"影视•美剧网[js]","type":3,"api":"./lib/drpy2.min.js","ext":"./js/drpy2/美剧网.js"},
 {"key":"drpy_js_皮皮鸭","name":"影视•皮皮鸭[js]","type":3,"api":"./lib/drpy2.min.js","ext":"./js/drpy2/皮皮鸭.js"},
-{"key":"drpy_js_热播之家","name":"影视•热播之家[js]","type":3,"api":"./lib/drpy2.min.js","ext":"./js/drpy2/热播之家.js"},
 {"key":"drpy_js_素白白","name":"影视•素白白[js]","type":3,"api":"./lib/drpy2.min.js","ext":"./js/drpy2/素白白.js"},
 {"key":"drpy_js_网飞.TV","name":"影视•网飞.TV[js]","type":3,"api":"./lib/drpy2.min.js","ext":"./js/drpy2/网飞.TV.js"},
 {"key":"drpy_js_蜥蜴影视","name":"影视•蜥蜴影视[js]","type":3,"api":"./lib/drpy2.min.js","ext":"./js/drpy2/蜥蜴影视.js"},
@@ -129,7 +119,24 @@
 {"key":"drpy_js_KUBO影视[飞]","name":"起飞•KUBO影视[js]","type":3,"api":"./lib/drpy2.min.js","ext":"./js/drpy2/KUBO影视[飞].js"},
 {"key":"drpy_js_爱壹帆[飞]","name":"起飞•爱壹帆[js]","type":3,"api":"./lib/drpy2.min.js","ext":"./js/drpy2/爱壹帆[飞].js"},
 {"key":"drpy_js_欧乐影院[飞]","name":"起飞•欧乐影院[js]","type":3,"api":"./lib/drpy2.min.js","ext":"./js/drpy2/欧乐影院[飞].js"},
+{"key":"drpy_js_美益达[V2]","name":"影视•美益达[V2]","type":3,"api":"./lib/drpy2.min.js","ext":"./js/drpy2/美益达[V2].js"},
+{"key":"drpy_js_玩偶姐姐","name":"玩偶姐姐","type":3,"api":"./lib/drpy2.min.js","ext":"./js/drpy2/玩偶姐姐.js"},
+{"key":"drpy_js_朱古力","name":"朱古力","type":3,"api":"./lib/drpy2.min.js","ext":"./js/drpy2/朱古力.js"},
+{"key":"drpy_js_Missav","name":"Missav","type":3,"api":"./lib/drpy2.min.js","ext":"./js/drpy2/Missav.js"},
+
+  
+{"key":"drpy_js_快看","name":"影视•快看[js]","type":3,"api":"./lib/drpy2.min.js","ext":"./js/drpy2/快看.js"},
+{"key":"drpy_js_量子资源","name":"影视•量子资源[js]","type":3,"api":"./lib/drpy2.min.js","ext":"./js/drpy2/量子资源.js"},
+{"key":"drpy_js_539影视","name":"影视•539影视[js]","type":3,"api":"./lib/drpy2.min.js","ext":"./js/drpy2/539影视.js"},
+{"key":"drpy_js_567电影院","name":"影视•567电影院[js]","type":3,"api":"./lib/drpy2.min.js","ext":"./js/drpy2/567电影院.js"},
+{"key":"drpy_js_ikanbot3","name":"影视•爱看机器人3[js]","type":3,"api":"./lib/drpy2.min.js","ext":"./js/drpy2/ikanbot3.js","searchable":1,"quickSearch":1,"changeable":1},
 {"key":"drpy_js_小宝影院[飞]","name":"起飞•小宝影院[js]","type":3,"api":"./lib/drpy2.min.js","ext":"./js/drpy2/小宝影院[飞].js"},
+{"key":"drpy_js_热播之家","name":"影视•热播之家[js]","type":3,"api":"./lib/drpy2.min.js","ext":"./js/drpy2/热播之家.js"},
+
+
+
+
+
 
 
 {"key":"飞娱影视","name":"飞娱•影视","type":3,"api":"csp_Feiyu"},
@@ -285,9 +292,7 @@
 //{"key":"Hanime","name":"Hanime","type":3,"api":"csp_Hanime","searchable":1,"recordable":0,"style":{"type":"rect","ratio":0.68},"jar":"./jar/pg_spider.jar"},
 
 {"key":"drpy_js_ss直播","name":"ss直播","type":3,"api":"./lib/drpy2.min.js","ext":"./js/drpy2/ss直播.js","timeout":30},
-{"key":"drpy_js_玩偶姐姐","name":"玩偶姐姐","type":3,"api":"./lib/drpy2.min.js","ext":"./js/drpy2/玩偶姐姐.js"},
-{"key":"drpy_js_朱古力","name":"朱古力","type":3,"api":"./lib/drpy2.min.js","ext":"./js/drpy2/朱古力.js"},
-{"key":"drpy_js_Missav","name":"Missav","type":3,"api":"./lib/drpy2.min.js","ext":"./js/drpy2/Missav.js"},
+
 {"key":"drpy_js_91porn","name":"91porn","type":3,"api":"./lib/drpy2.min.js","ext":"./js/drpy2/91porn.js","searchable":1,"quickSearch":1,"changeable":1,"timeout":60},
 {"key":"drpy_js_xvideos","name":"Xvideos","type":3,"api":"./lib/drpy2.min.js","ext":"./js/drpy2/xvideos.js","searchable":1,"quickSearch":1,"changeable":1,"timeout":60},
 {"key":"drpy_js_pornhub","name":"Pornhub","type":3,"api":"./lib/drpy2.min.js","ext":"./js/drpy2/pornhub.js","searchable":1,"quickSearch":1,"changeable":1,"timeout":60},
