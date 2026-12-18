@@ -280,16 +280,16 @@
 
 
 
-//{"key":"Cable","name":"CableAV","type":3,"api":"csp_Cable","searchable":1,"quickSearch":1,"changeable":1,"filterable":0,"timeout":60,"jar":"./jar/pg_spider.jar"},
-//{"key":"AvTime","name":"AvTime","type":3,"api":"csp_AvTime","searchable":1,"changeable":0,"jar":"./jar/pg_spider.jar"},
-//{"key":"Top888","name":"Top888","type":3,"api":"csp_Top888","searchable":1,"changeable":0,"jar":"./jar/pg_spider.jar"},
-//{"key":"csp_JavBus","name":"JavBus","type":3,"api":"csp_JavBus","searchable":1,"quickSearch":1,"filterable":1,"changeable":0,"style":{"type":"rect","ratio":1.77},"timeout":60,"ext":"./lib/token99188.json","jar":"./jar/pg_spider.jar"},
-//{"key":"csp_JavDb","name":"JavDb","type":3,"api":"csp_JavDb","searchable":1,"quickSearch":1,"filterable":1,"changeable":0,"style":{"type":"rect","ratio":1.77},"timeout":60,"ext":"./lib/token99188.json","jar":"./jar/pg_spider.jar"},
-//{"key":"泥巴","name":"泥巴","type":3,"api":"csp_NiNi","searchable":1,"ext":"1","jar":"./jar/pg_spider.jar"},
-//{"key":"18AV","name":"18AV","type":3,"api":"csp_Eighteen","searchable":1,"recordable":0,"style":{"type":"rect","ratio":1.485},"jar":"./jar/pg_spider.jar"},
-//{"key":"Jable","name":"Jable","type":3,"api":"csp_Jable","searchable":1,"recordable":0,"style":{"type":"rect","ratio":1.77},"jar":"./jar/pg_spider.jar"},
-//{"key":"MissAV","name":"MissAV","type":3,"api":"csp_Miss","searchable":1,"recordable":0,"style":{"type":"rect","ratio":1.78},"jar":"./jar/pg_spider.jar"},
-//{"key":"Hanime","name":"Hanime","type":3,"api":"csp_Hanime","searchable":1,"recordable":0,"style":{"type":"rect","ratio":0.68},"jar":"./jar/pg_spider.jar"},
+{"key":"Cable","name":"CableAV","type":3,"api":"csp_Cable","searchable":1,"quickSearch":1,"changeable":1,"filterable":0,"timeout":60,"jar":"./jar/pg_spider.jar"},
+{"key":"AvTime","name":"AvTime","type":3,"api":"csp_AvTime","searchable":1,"changeable":0,"jar":"./jar/pg_spider.jar"},
+{"key":"Top888","name":"Top888","type":3,"api":"csp_Top888","searchable":1,"changeable":0,"jar":"./jar/pg_spider.jar"},
+{"key":"csp_JavBus","name":"JavBus","type":3,"api":"csp_JavBus","searchable":1,"quickSearch":1,"filterable":1,"changeable":0,"style":{"type":"rect","ratio":1.77},"timeout":60,"ext":"./lib/token99188.json","jar":"./jar/pg_spider.jar"},
+{"key":"csp_JavDb","name":"JavDb","type":3,"api":"csp_JavDb","searchable":1,"quickSearch":1,"filterable":1,"changeable":0,"style":{"type":"rect","ratio":1.77},"timeout":60,"ext":"./lib/token99188.json","jar":"./jar/pg_spider.jar"},
+{"key":"泥巴","name":"泥巴","type":3,"api":"csp_NiNi","searchable":1,"ext":"1","jar":"./jar/pg_spider.jar"},
+{"key":"18AV","name":"18AV","type":3,"api":"csp_Eighteen","searchable":1,"recordable":0,"style":{"type":"rect","ratio":1.485},"jar":"./jar/pg_spider.jar"},
+{"key":"Jable","name":"Jable","type":3,"api":"csp_Jable","searchable":1,"recordable":0,"style":{"type":"rect","ratio":1.77},"jar":"./jar/pg_spider.jar"},
+{"key":"MissAV","name":"MissAV","type":3,"api":"csp_Miss","searchable":1,"recordable":0,"style":{"type":"rect","ratio":1.78},"jar":"./jar/pg_spider.jar"},
+{"key":"Hanime","name":"Hanime","type":3,"api":"csp_Hanime","searchable":1,"recordable":0,"style":{"type":"rect","ratio":0.68},"jar":"./jar/pg_spider.jar"},
 
 {"key":"drpy_js_ss直播","name":"ss直播","type":3,"api":"./lib/drpy2.min.js","ext":"./js/drpy2/ss直播.js","timeout":30},
 
