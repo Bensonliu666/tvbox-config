@@ -18,6 +18,14 @@
 {"key":"新6V","name":"🧲新6V┃磁力","type":3,"api":"csp_SixVGuard","timeout":10,"searchable":1,"quickSearch":1,"changeable":0,"ext":"https://www.xb6v.com/","jar":"./jar/fan.txt"},
 
 
+{"key":"一起影视","name":"一起•APP","type":3,"api":"csp_AppYQK","searchable":1,"quickSearch":1,"filterable":0},
+{"key":"咕噜","name":"咕噜•APP","type":3,"api":"csp_Gulu","searchable":1,"quickSearch":1,"filterable":1},
+{"key":"华谊","name":"华谊•APP","type":3,"api":"csp_AppDrama","searchable":1,"quickSearch":1,"filterable":1,"ext":{"appName":"华谊","publicKey":"MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQCr8SzZhjYy+rsya1K09t8d2K50pWFoBkgUqMpKOiW+3IEVKd4eTdvg9RSOjQ82kypL6R9BnsmrS1V8s4PVDwjQbUtYhTPPC9Hz16qY7rpD6m0d2vr09/UpWQ5uOy9PR0QTrsioveZ+DIe9jc3C+zBCu/kZSY/R8stwJoiitki3gwIDAQAB","dataKey":"V04XQZNYRWN6T0JODZFIAG5CTZB3PT0=","dataIv":"OC1A06E197EF10CF3F6058CA7A803B5E","pkg":"com.lxf.sncgtzxyx","host":"","site":"https://1851089669.cdn.123clouddisk.com/1851089669/44107727","version":"6.0.0.1","decrypt":"0"}},
+{"key":"橘汁","name":"橘汁•APP","type":3,"api":"csp_AppDrama","searchable":1,"quickSearch":1,"filterable":1,"ext":{"appName":"橘汁","publicKey":"MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQCr8SzZhjYy+rsya1K09t8d2K50pWFoBkgUqMpKOiW+3IEVKd4eTdvg9RSOjQ82kypL6R9BnsmrS1V8s4PVDwjQbUtYhTPPC9Hz16qY7rpD6m0d2vr09/UpWQ5uOy9PR0QTrsioveZ+DIe9jc3C+zBCu/kZSY/R8stwJoiitki3gwIDAQAB","dataKey":"ZU1DSFFWNENKMDYXVUQRN0ZJDUC4PQ==","dataIv":"OC1A06E197EF10CF3F6058CA7A803B5E","pkg":"com.asjdhjhd.mgd.p3","host":"","site":"https://1848463092.cdn.123clouddisk.com/1848463092/cct/az.txt","version":"3.0.7.0","decrypt":"1"}},
+{"key":"搬运","name":"搬运•4K","type":3,"api":"csp_BanYunDao","searchable":1,"quickSearch":1,"timeout":60},
+{"key":"双星","name":"双星•4K","type":3,"api":"csp_ShuangXing","searchable":1,"quickSearch":0,"filterable":0,"style":{"type":"list"},"timeout":60},
+{"key":"ACFun","name":"ACFun•合集","type":3,"api":"csp_ACFun","searchable":1,"quickSearch":0,"filterable":0,"changeable":0,"style":{"type":"rect","ratio":1.433}},
+
 
 {"key":"热播影视","name":"热播•APP","type":3,"api":"csp_AppRJ","searchable":1,"quickSearch":1,"filterable":0,"ext":{"url":"http://v.rbotv.cn"}},
 {"key":"天堂","name":"天堂•APP","type":3,"api":"csp_AppDrama","searchable":1,"quickSearch":1,"filterable":1,"ext":{"appName":"电影天堂","publicKey":"MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQCduNEnfxGaLuQRk5ABzXHhPV43zi00sCHjLo8BYc+Wi6xXm2b4v0i28Sq4WlNCKhseft9fz8kO/qLr6/022o1RcuOU7e4GFL3U9WnNODwRBYSYWd+K8nqpI/tAUDmZEBGRWqjrc7x6aMl3A+xpnWkLbPCLsuhbuuUE3tv09oeOpwIDAQAB","dataKey":"D2KREWRIBVNAUJJYEDL4VFHOY2Q0PQ==","dataIv":"OC1A06E197EF10CF3F6058CA7A803B5E","pkg":"com.dytiantang.one","host":"","site":"https://dyttandroid04-1372779881.cos.ap-shanghai.myqcloud.com/app_dyttandroid.txt","version":"3.0.0.7","decrypt":"0"}},
@@ -45,7 +53,7 @@
 {"key":"茉莉","name":"茉莉•APP","type":3,"api":"csp_AppGet","searchable":1,"changeable":1,"ext":{"site":"https://allinadmin.oss-cn-hangzhou.aliyuncs.com/bk/9.txt","dataKey":"88689667dce61725","dataIv":"88689667dce61725"}},
 {"key":"即刻","name":"即刻•4K","type":3,"api":"csp_Jike","searchable":1,"quickSearch":0,"filterable":0,"timeout":60},
 
-  
+
 {"key":"drpy_js_539影视","name":"影视•539影视[js]","type":3,"api":"./lib/drpy2_single.js","ext":"./js/drpy2/539影视.js"},
 {"key":"drpy_js_567电影院","name":"影视•567电影院[js]","type":3,"api":"./lib/drpy2_single.js","ext":"./js/drpy2/567电影院.js"},
 {"key":"drpy_js_快看","name":"影视•快看[js]","type":3,"api":"./lib/drpy2_single.js","ext":"./js/drpy2/快看.js"},
@@ -55,7 +63,7 @@
 {"key":"drpy_js_ikanbot3","name":"影视•爱看机器人3[js]","type":3,"api":"./lib/drpy2_single.js","ext":"./js/drpy2/ikanbot3.js","searchable":1,"quickSearch":1,"changeable":1},
 {"key":"drpy_js_小宝影院[飞]","name":"起飞•小宝影院[js]","type":3,"api":"./lib/drpy2_single.js","ext":"./js/drpy2/小宝影院[飞].js"},
 {"key":"drpy_js_热播之家","name":"影视•热播之家[js]","type":3,"api":"./lib/drpy2_single.js","ext":"./js/drpy2/热播之家.js"},
-  
+
 {"key":"独播影视","name":"独播•影视","type":3,"api":"csp_Duboku"},
 {"key":"金牌影视","name":"金牌•影视","type":3,"api":"csp_Jpys","ext":"https://y2s52n7.com,https://m.hkybqufgh.com,https://m.sizhengxt.com,https://m.9zhoukj.com,https://m.sizhengxt.com,https://m.jiabaide.cn"},
 {"key":"骚火影视","name":"骚火•影视","type":3,"api":"csp_SaoHuo","ext":"https://shdy5.us"},
@@ -88,6 +96,12 @@
 {"key":"juliang","name":"影视•巨量","type":1,"api":"https://api.juliang.live/api/provide/vod/","searchable":1,"quickSearch":1,"filterable":1,"changeable":1},
 {"key":"wujin","name":"影视•无尽","type":1,"api":"https://api.wujinapi.com/api.php/provide/vod/","searchable":1,"quickSearch":1,"filterable":1,"changeable":1},
 {"key":"modu","name":"影视•魔都","type":1,"api":"https://caiji.moduapi.cc/api.php/provide/vod/","searchable":1,"quickSearch":1,"filterable":1,"changeable":1},
+{"key":"电影天堂","name":"影视•电影天堂","type":1,"api":"https://api.dyttcj.com/api.php/provide/vod","searchable":1,"quickSearch":1,"filterable":1,"changeable":1,"playerType":2},
+{"key":"量子","name":"影视•量子[直连]","type":1,"api":"https://lzzyapi.com/api.php/provide/vod/?ac=list","searchable":1,"categories":["动作片","喜剧片","爱情片","科幻片","恐怖片","剧情片","战争片","国产剧","香港剧","韩国剧","欧美剧","记录片","台湾剧","日本剧","海外剧","泰国剧","大陆综艺","港台综艺","日韩综艺","欧美综艺","国产动漫","日韩动漫","欧美动漫","港台动漫","海外动漫"]},
+{"key":"索尼","name":"影视•索尼[直连]","type":0,"api":"https://suonizy.com/api.php/provide/vod/at/xml/","searchable":1,"categories":["动作片","喜剧片","爱情片","科幻片","恐怖片","剧情片","战争片","国产剧","欧美剧","港剧","台剧","韩剧","日剧","泰剧","纪录片","海外剧","大陆综艺","港台综艺","日韩综艺","欧美综艺","国产动漫","日韩动漫","欧美动漫","港台动漫","海外动漫","影视解说"]},
+{"key":"极速资源","name":"影视•极速[直连]","type":1,"api":"https://jszyapi.com/api.php/provide/vod/?ac=list","searchable":1,"categories":["欧美剧","香港剧","韩剧","日剧","马泰剧","动作片","爱情片","喜剧片","科幻片","恐怖片","剧情片","战争片","记录片","动漫","内地剧","动画片","中国动漫","日本动漫","欧美动漫","综艺","台湾剧","体育赛事","大陆综艺","日韩综艺","港台综艺","欧美综艺","灾难片","悬疑片","犯罪片","奇幻片","短剧"],"header":{"User-Agent":"Mozilla/5.0(iPhone;CPUiPhoneOS15_2likeMacOSX)AppleWebKit/605.1.15(KHTML,likeGecko)Version/14.0Mobile/15E148Safari/604.1"}},
+{"key":"暴風","name":"影视•暴風[直连]","type":1,"api":"https://apibfzy.com/api.php/provide/vod/","searchable":1,"changeable":1},
+{"key":"zy360","name":"影视•360","type":1,"api":"https://360zy.com/api.php/provide/vod/","searchable":1,"quickSearch":1,"filterable":1,"changeable":1},
 
 
 {"key":"drpy_js_360影视","name":"官源•360","type":3,"api":"./lib/drpy2.min.js","ext":"./js/360影视.js"},
