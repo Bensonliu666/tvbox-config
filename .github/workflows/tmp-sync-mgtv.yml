@@ -1,0 +1,20 @@
+name: tmp-sync-mgtv
+on: push
+permissions:
+  contents: write
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch files
+        run: |
+          curl -fsSL "https://aka.doubaocdn.com/s/VhWf2U8HpD" -o config1.json
+          curl -fsSL "https://aka.doubaocdn.com/s/CLRtuzBh82" -o 'js/百忙无果.js'
+      - name: Commit
+        run: |
+          git config user.name "sync-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add config1.json 'js/百忙无果.js'
+          git commit -m "fix: mgtv search api signature [skip ci]" || echo "no change"
+          git push
