@@ -77,13 +77,11 @@
 {"key":"河马短剧","name":"河马•短剧","type":3,"api":"csp_ShortHema","genre":"shortdrama"},
 
 
-{"key":"天涯采集","name":"天涯[直连]","type":1,"api":"http://tyyszy.com/api.php/provide/vod","searchable":1,"quickSearch":1,"changeable":1,"filterable":1,"playerType":2},
-{"key":"天涯","name":"天涯[直连]","type":1,"api":"https://tyyszyapi.com/api.php/provide/vod/at/?ac=list","playUrl":"","searchable":1,"quickSearch":1},
 {"key":"天涯API","name":"天涯API[直连]","type":1,"api":"https://tyyszyapi.com/api.php/provide/vod","searchable":1,"quickSearch":1},
 {"key":"极速","name":"极速[直连]","type":1,"api":"https://jszyapi.com/api.php/provide/vod/?ac=list","searchable":1,"categories":["欧美剧","香港剧","韩剧","日剧","马泰剧","动作片","爱情片","喜剧片","科幻片","恐怖片","剧情片","战争片","记录片","动漫","内地剧","动画片","中国动漫","日本动漫","欧美动漫","综艺","台湾剧","体育赛事","大陆综艺","日韩综艺","港台综艺","欧美综艺","灾难片","悬疑片","犯罪片","奇幻片","短剧"],"header":{"User-Agent":"Mozilla/5.0(iPhone;CPUiPhoneOS15_2likeMacOSX)AppleWebKit/605.1.15(KHTML,likeGecko)Version/14.0Mobile/15E148Safari/604.1"}},
 {"key":"建安采集","name":"建安[直连]","type":1,"api":"http://154.219.117.232:9981/jacloudapi.php/provide/vod","searchable":1,"quickSearch":1,"changeable":1,"filterable":1,"playerType":2},
 {"key":"光速","name":"光速[直连]","type":1,"api":"https://api.guangsuapi.com/api.php/provide/vod/","searchable":1,"quickSearch":1,"filterable":1,"playerType":2},
-{"key":"金鹰","name":"金鹰[直连]","type":1,"api":"https://jinyingzy.com/api.php/provide/vod/","searchable":1,"quickSearch":1,"filterable":1,"playerType":2},
+{"key":"金鹰1","name":"金鹰[直连]","type":1,"api":"https://jinyingzy.com/api.php/provide/vod/","searchable":1,"quickSearch":1,"filterable":1,"playerType":2},
 {"key":"金鹰影视","name":"金鹰影视[直连]","type":0,"api":"https://jyzyapi.com/provide/vod/from/jinyingm3u8/at/xml/","searchable":1,"quickSearch":1,"filterable":1},
 {"key":"金鹰","name":"金鹰[直连]","type":1,"api":"https://jyzyapi.com/provide/vod/","searchable":1,"quickSearch":1},
 {"key":"高清网","name":"金鹰[直连]","type":1,"api":"https://api.1080zyku.com/inc/apijson.php","searchable":1,"quickSearch":1,"filterable":1,"playurl":"json:https://uutb.centos.chat/jsonwjm.php/?url=","categories":["短剧","邵氏电影","爽文短剧","动作片","国产剧","喜剧片","爱情片","科幻片","恐怖片","剧情片","战争片","记录片","欧美剧","日本剧","泰国剧","韩国剧","台湾剧","香港剧","大陆综艺","港台综艺","日韩综艺","欧美综艺","国产动漫","日韩动漫","欧美动漫"]},
@@ -91,8 +89,6 @@
 {"key":"爬虫","name":"爬虫[直连]","type":1,"api":"https://dy.7772888.xyz/api.php/tvbox","searchable":1,"quickSearch":1,"filterable":1,"playerType":2},
 {"key":"猫眼","name":"猫眼[直连]","type":1,"api":"https://api.maoyanapi.top/api.php/provide/vod/at/json","searchable":1,"quickSearch":1,"filterable":1,"playerType":2},
 {"key":"U酷","name":"U酷[直连]","type":1,"api":"https://api.ukuapi88.com/api.php/provide/vod/","searchable":1,"quickSearch":1,"filterable":1,"playerType":2},
-{"key":"U酷影视","name":"U酷影视[直连]","type":0,"api":"https://api.ukuapi88.com/api.php/provide/vod/from/ukm3u8/at/xml","searchable":1,"quickSearch":1,"filterable":1},
-{"key":"itv_03","name":"U酷[直连]","type":1,"api":"https://api.ukuapi88.com/api.php/provide/vod/from/ukm3u8/","searchable":0,"quickSearch":0,"filterable":1},
 {"key":"最大","name":"最大[直连]","type":1,"api":"https://api.zuidapi.com/api.php/provide/vod/?ac=list","searchable":1,"quickSearch":1,"filterable":1,"playerType":2},
 {"key":"虎牙","name":"虎牙[直连]","type":1,"api":"https://www.huyaapi.com/api.php/provide/vod/","searchable":1,"quickSearch":1,"filterable":1,"playerType":2},
 {"key":"虎牙","name":"琥珀[直连]","type":1,"api":"https://www.huyaapi.com/api.php/provide/vod/from/hym3u8","searchable":0,"quickSearch":0,"categories":["内地剧","动作片","科幻片","战争片","喜剧片","爱情片","恐怖片","犯罪片","剧情片","冒险片","记录片","伦理片","韩剧","香港剧","台湾剧","欧美剧","日剧","马泰剧","体育赛事","综艺","动画片","中国动漫","日本动漫","欧美动漫"]},
