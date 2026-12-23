@@ -4,7 +4,7 @@ var rule = {
     host: 'https://pianku.api.mgtv.com',
     homeUrl: 'https://pianku.api.mgtv.com/rider/list/pcweb/v3?platform=pcweb&channelId=2&pn=1&pc=80&hudong=1&_support=10000000&kind=a1&area=a1',
     推荐: '*',
-    searchUrl: 'https://mobileso.bz.mgtv.com/msite/search/v2?q=**&pn=fypage&pc=10',
+    searchUrl: 'https://mobileso.bz.mgtv.com/pc/search/v2?q=**&pn=fypage&pc=10',
     detailUrl: 'https://pcweb.api.mgtv.com/episode/list?page=1&size=50&video_id=fyid',
     searchable: 2,
     quickSearch: 0,
@@ -165,30 +165,91 @@ var rule = {
         setResult(d);
     }),
     搜索: $js.toString(() => {
-        fetch_params.headers.Referer = "https://www.mgtv.com";
-        fetch_params.headers["User-Agent"] = MOBILE_UA;
-        let d = [];
-        let html = request(input);
-        let json = JSON.parse(html);
-        json.data.contents.forEach(function(data) {
-            if (data.type && data.type == 'media') {
-                let item = data.data[0];
-                if (item.source === "imgo") {
-                    let fyclass = '';
-                    try {
-                        fyclass = item.rpt.match(/idx=(.*?)&/)[1] + '$';
-                    } catch (e) {
-                        log(e.message);
-                    }
-                    d.push({
-                        title: item.title.replace(/<B>|<\/B>/g, ''),
-                        img: item.img || '',
-                        content: '',
-                        desc: item.desc.join(','),
-                        url: fyclass + item.url.match(/.*\/(.*?)\.html/)[1]
-                    });
-                }
+        // 芒果 PC 搜索接口签名：signature = md5(secret + 按 key 排序的 query + secret)
+        // query 值用 encodeURI 编码，空值参数剔除
+        const MGT_SECRET = 'xHAa3YZflWLogZUOzl';
+        const MGT_DID = 'e1f2a3b4-c5d6-4e7f-8a9b-0c1d2e3f4a5b';
+
+        function mgtSign(wd, pn) {
+            let i, nonce = '';
+            let p2 = function (x) { return x < 10 ? '0' + x : '' + x; };
+            for (i = 0; i < 32; i++) nonce += Math.floor(Math.random() * 16).toString(16);
+            let d = new Date();
+            let ts = d.getUTCFullYear() + '-' + p2(d.getUTCMonth() + 1) + '-' + p2(d.getUTCDate()) + 'T' +
+                p2(d.getUTCHours()) + ':' + p2(d.getUTCMinutes()) + ':' + p2(d.getUTCSeconds()) + 'Z';
+            let p = {
+                allowedRC: '1', src: 'mgtv', did: MGT_DID, timestamp: ts, signVersion: '1',
+                signNonce: nonce, q: wd, pn: '' + (pn || 1), pc: '10',
+                uid: '', corr: '1', _support: '10000000'
+            };
+            let keys = Object.keys(p).filter(function (k) { return String(p[k]).trim() !== ''; }).sort();
+            let qs = keys.map(function (k) { return k + '=' + encodeURI(String(p[k])); }).join('&');
+            let raw = MGT_SECRET + qs + MGT_SECRET;
+            let sig = (typeof md5 === 'function') ? md5(raw) : CryptoJS.MD5(raw).toString();
+            return 'https://mobileso.bz.mgtv.com/pc/search/v2?' + qs + '&signature=' + sig;
+        }
+
+        let wd = '', pn = 1;
+        try {
+            let mq = input.match(/[?&]q=([^&]*)/);
+            if (mq) wd = decodeURIComponent(mq[1]);
+            let mp = input.match(/[?&]pn=(\d+)/);
+            if (mp) pn = parseInt(mp[1]);
+        } catch (e) {
+            log('搜索参数解析: ' + e.message);
+        }
+
+        let json = null;
+        try {
+            json = JSON.parse(request(mgtSign(wd, pn)));
+        } catch (e) {
+            log('签名请求失败，回退原地址: ' + e.message);
+            json = null;
+        }
+        if (!json || json.code !== 200) {
+            try {
+                json = JSON.parse(request(input));
+            } catch (e) {
+                log('搜索请求失败: ' + e.message);
+                json = null;
             }
+        }
+
+        let d = [];
+        let contents = (json && json.data && json.data.contents) || [];
+        contents.forEach(function (c) {
+            let info = c.data || {};
+            // 剧集/电影直接给 sourceList，综艺(program)把每年一份放在 yearList 里
+            let groups = (info.yearList && info.yearList.length) ? info.yearList : [info];
+            groups.forEach(function (g) {
+                if (!g || !g.sourceList) return;
+                let src = null;
+                for (let i = 0; i < g.sourceList.length; i++) {
+                    let s = g.sourceList[i];
+                    if (s.source === 'imgo' || /mgtv\.com/.test(s.url || '')) {
+                        src = s;
+                        break;
+                    }
+                }
+                if (!src) return;
+                let vid = src.vid || '';
+                if (!vid) {
+                    let m = (src.url || '').match(/\/(\d+)\.html/);
+                    vid = m ? m[1] : '';
+                }
+                if (!vid) return;
+                let desc = [];
+                (g.desc || []).forEach(function (x) {
+                    if (x && x.text) desc.push(x.label + ':' + x.text);
+                });
+                d.push({
+                    title: (g.title || g.hitTitle || info.title || info.hitTitle || '').replace(/<B>|<\/B>/g, ''),
+                    img: g.pic || info.pic || '',
+                    desc: desc.join(' / '),
+                    content: info.story || g.story || '',
+                    url: vid
+                });
+            });
         });
         setResult(d);
     })
