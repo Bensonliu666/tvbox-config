@@ -9,12 +9,28 @@ jobs:
       - uses: actions/checkout@v4
       - name: Fetch files
         run: |
-          curl -fsSL "https://aka.doubaocdn.com/s/VhWf2U8HpD" -o config1.json
-          curl -fsSL "https://aka.doubaocdn.com/s/CLRtuzBh82" -o 'js/百忙无果.js'
+          {
+            echo "== config1 =="
+            curl -sSL -w '\nHTTP=%{http_code} SIZE=%{size_download}\n' "https://aka.doubaocdn.com/s/VhWf2U8HpD" -o config1.json || echo "curl exit $?"
+            ls -l config1.json || true
+            echo "== js =="
+            curl -sSL -w '\nHTTP=%{http_code} SIZE=%{size_download}\n' "https://aka.doubaocdn.com/s/CLRtuzBh82" -o "js/百忙无果.js" || echo "curl exit $?"
+            ls -l "js/百忙无果.js" || true
+            echo "== head =="
+            head -c 160 config1.json || true
+          } > diag.txt 2>&1
       - name: Commit
         run: |
           git config user.name "sync-bot"
           git config user.email "bot@users.noreply.github.com"
-          git add config1.json 'js/百忙无果.js'
-          git commit -m "fix: mgtv search api signature [skip ci]" || echo "no change"
+          sz1=$(stat -c%s config1.json 2>/dev/null || echo 0)
+          sz2=$(stat -c%s "js/百忙无果.js" 2>/dev/null || echo 0)
+          echo "sizes: $sz1 $sz2" >> diag.txt
+          if [ "$sz1" -gt 60000 ] && [ "$sz2" -gt 12000 ]; then
+            git add config1.json "js/百忙无果.js" diag.txt
+            git commit -m "fix: mgtv search api + config1 uncomment [skip ci]"
+          else
+            git add diag.txt
+            git commit -m "diag only [skip ci]"
+          fi
           git push
