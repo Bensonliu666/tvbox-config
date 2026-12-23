@@ -48,9 +48,6 @@
 {"key":"drpy_js_539影视","name":"539影视[js]","type":3,"api":"./lib/drpy2_single.js","ext":"./js/drpy2/539影视.js"},
 {"key":"drpy_js_567电影院","name":"567电影院[js]","type":3,"api":"./lib/drpy2_single.js","ext":"./js/drpy2/567电影院.js"},
 {"key":"drpy_js_快看","name":"快看[js]","type":3,"api":"./lib/drpy2_single.js","ext":"./js/drpy2/快看.js"},
-//{"key":"drpy_js_量子","name":"量子[js]","type":3,"api":"./lib/drpy2_single.js","ext":"./js/drpy2/量子.js"},
-//{"key":"drpy_js_ikanbot3","name":"爱看机器人3[js]","type":3,"api":"./lib/drpy2_single.js","ext":"./js/drpy2/ikanbot3.js","searchable":1,"quickSearch":1,"changeable":1},
-//{"key":"drpy_js_小宝影院[飞]","name":"起飞•小宝影院[js]","type":3,"api":"./lib/drpy2_single.js","ext":"./js/drpy2/小宝影院[飞].js"},
 {"key":"drpy_js_热播之家","name":"热播之家[js]","type":3,"api":"./lib/drpy2_single.js","ext":"./js/drpy2/热播之家.js"},
 
 {"key":"独播影视","name":"独播•影视","type":3,"api":"csp_Duboku"},
@@ -157,7 +154,6 @@
 {"key":"drpy_js_xb6v","name":"新版6v[js]","type":3,"api":"./lib/drpy2.min.js","searchable":1,"quickSearch":1,"changeable":1,"playerType":1,"timeout":30,"ext":"./js/xb6v.js"},
 {"key":"cupfox_in","name":"茶杯狐•cupfox.in","type":3,"api":"./lib/drpy2.min.js","searchable":1,"quickSearch":1,"changeable":1,"filterable":0,"header":{"User-Agent":"Mozilla/5.0(WindowsNT10.0;Win64;x64)AppleWebKit/537.36(KHTML,likeGecko)Chrome/136.0.0.0Safari/537.36Edg/136.0.0.0"},"ext":"./js/茶杯狐.js"},
 {"key":"新闪雷","name":"新闪雷•MP4","type":3,"api":"./lib/drpy2.min.js","header":{"User-Agent":"Mozilla/5.0(WindowsNT10.0;Win64;x64)AppleWebKit/537.36(KHTML,likeGecko)Chrome/136.0.0.0Safari/537.36Edg/136.0.0.0"},"ext":"./js/新闪雷.js"},
-//{"key":"闪雷","name":"闪雷•MP4","type":3,"api":"./lib/drpy2.min.js","header":{"User-Agent":"Mozilla/5.0(WindowsNT10.0;Win64;x64)AppleWebKit/537.36(KHTML,likeGecko)Chrome/136.0.0.0Safari/537.36Edg/136.0.0.0"},"ext":"./js/678.js"},
 
 //哔哩
 {"key":"bili_di","name":"🅱️┃哔哩┃直连","type":3,"api":"./lib/drpy2.min.js","searchable":1,"quickSearch":1,"changeable":0,"filterable":0,"ext":"./js/bili_drpy.js"},
@@ -200,7 +196,6 @@
 {"key":"drpy_js_评书随身听","name":"评书┃评书随身听[js]","type":3,"api":"./lib/drpy2.min.js","changeable":0,"ext":"./js/评书随身听.js"},
 {"key":"drpy_js_相声随身听","name":"相声┃相声随身听[js]","type":3,"api":"./lib/drpy2.min.js","changeable":0,"ext":"./js/相声随身听.js"},
 {"key":"drpy_js_蜻蜓FM","name":"广播┃蜻蜓FM[js]","type":3,"api":"./lib/drpy2.min.js","changeable":0,"ext":"./js/蜻蜓FM.js"},
-//{"key":"drpy_js_博看听书","name":"听书┃博看听书[js]","type":3,"api":"./lib/drpy2.min.js","changeable":0,"ext":"./js/博看听书.js"},
 {"key":"drpy_js_广播迷FM","name":"广播┃广播迷FM[js]","type":3,"api":"./lib/drpy2.min.js","changeable":0,"ext":"./js/广播迷FM.js"},
 {"key":"drpy_js_A8音乐","name":"音频┃A8音乐[js]","type":3,"api":"./lib/drpy2.min.js","ext":"./js/A8音乐.js"},
 {"key":"drpy_js_DJ音乐","name":"音频┃DJ音乐[js]","type":3,"api":"./lib/drpy2.min.js","changeable":0,"ext":"./js/DJ音乐.js"},
@@ -221,7 +216,6 @@
 {"key":"laosebizy.com","name":"💕老色逼(直连)","type":1,"api":"https://apilsbzy1.com/api.php/provide/vod/?ac=list","searchable":1,"filterable":1},
 {"key":"jingpinx.com","name":"★精品下(直连)","type":1,"api":"http://www.jingpinx.com/api.php/provide/vod/?ac=list","searchable":1,"filterable":1},
 {"key":"didizy.com","name":"♥滴滴(直连)","type":1,"api":"https://api.ddapi.cc/api.php/provide/vod/?ac=list","searchable":1,"filterable":1},
-//{"key":"色猫","name":"色猫[直连]","type":1,"api":"https://caiji.semaozy.net/inc/apijson_vod.php"},
 {"key":"zp128","name":"🔞鲨鱼影视[直连]","type":0,"api":"https://shayuapi.com/api.php/Seacms/vod/at/xml/","searchable":1,"quickSearch":1,"filterable":0},
 {"key":"沙鱼","name":"沙鱼[直连]","type":1,"api":"https://shayuapi.com/api.php/provide/vod/"},
 {"key":"*番号","name":"🔞番号[直连]","type":1,"api":"http://fhapi9.com/api.php/provide/vod/","searchable":0,"quickSearch":0,"filterable":0},
@@ -250,7 +244,6 @@
 {"key":"Jable","name":"Jable","type":3,"api":"csp_Jable","searchable":1,"recordable":0,"style":{"type":"rect","ratio":1.77},"jar":"./jar/pg_spider.jar"},
 {"key":"MissAV","name":"MissAV","type":3,"api":"csp_Miss","searchable":1,"recordable":0,"style":{"type":"rect","ratio":1.78},"jar":"./jar/pg_spider.jar"},
 {"key":"Hanime","name":"Hanime","type":3,"api":"csp_Hanime","searchable":1,"recordable":0,"style":{"type":"rect","ratio":0.68},"jar":"./jar/pg_spider.jar"},
-//{"key":"drpy_js_ss直播","name":"ss直播","type":3,"api":"./lib/drpy2_single.js","ext":"./js/drpy2/ss直播.js","timeout":30},
 {"key":"drpy_js_91porn","name":"91porn","type":3,"api":"./lib/drpy2_single.js","ext":"./js/drpy2/91porn.js","searchable":1,"quickSearch":1,"changeable":1,"timeout":60},
 {"key":"drpy_js_xvideos","name":"Xvideos","type":3,"api":"./lib/drpy2_single.js","ext":"./js/drpy2/xvideos.js","searchable":1,"quickSearch":1,"changeable":1,"timeout":60},
 {"key":"drpy_js_pornhub","name":"Pornhub","type":3,"api":"./lib/drpy2_single.js","ext":"./js/drpy2/pornhub.js","searchable":1,"quickSearch":1,"changeable":1,"timeout":60},
@@ -272,12 +265,10 @@
 
 //py
 {"key":"GZYS","name":"🎬┃瓜子影视┃PY","type":3,"api":"./PY/GZYS.py","searchable":1,"quickSearch":1,"filterable":0,"changeable":1},
-//{"key":"italkbbtv","name":"🌍┃ITalkBB┃PY","type":3,"api":"./PY/ITalkBBTV.py","searchable":1,"quickSearch":1,"filterable":0,"changeable":1},
 {"key":"Czsapp","name":"🎬┃厂长┃PY","type":3,"api":"./PY/Czsapp.py","searchable":1,"quickSearch":1,"filterable":0,"changeable":1},
 {"key":"Didahd","name":"🎬┃嘀嗒影视┃PY","type":3,"api":"./PY/Didahd.py","searchable":1,"quickSearch":1,"filterable":0,"changeable":1},
 {"key":"华数","name":"🎬┃华数┃PY","type":3,"api":"./PY/华数.py","searchable":1,"quickSearch":1,"filterable":0,"changeable":1},
 {"key":"闪雷1","name":"⚡┃闪雷┃PY","type":3,"api":"./PY/闪雷.py","searchable":1,"quickSearch":1,"filterable":0,"changeable":1},
-//{"key":"爱看短剧","name":"🎬┃爱看短剧┃PY","type":3,"api":"./PY/爱看短剧.py","searchable":1,"quickSearch":1,"filterable":0,"changeable":1},
 {"key":"河马短剧1","name":"🎬┃河马短剧┃PY","type":3,"api":"./PY/河马短剧.py","searchable":1,"quickSearch":1,"filterable":0,"changeable":1},
 {"key":"金牌影视1","name":"🎬┃金牌影视┃PY","type":3,"api":"./PY/金牌影视.py","searchable":1,"quickSearch":1,"filterable":0,"changeable":1,"ext":"{\"site\": \"https://y2s52n7.com,https://m.hkybqufgh.com,https://m.sizhengxt.com,https://m.9zhoukj.com,https://m.jiabaide.cn\"}"},
 {"key":"BLZB","name":"📺┃哔哩┃PY","type":3,"api":"./PY/BLZB.py","searchable":1,"quickSearch":1,"filterable":0,"changeable":1},
