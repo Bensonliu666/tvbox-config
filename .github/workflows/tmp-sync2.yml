@@ -1,0 +1,23 @@
+name: tmp-sync2
+on: push
+permissions:
+  contents: write
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build
+        run: |
+          cat b64_1.txt b64_2.txt b64_3.txt b64_4.txt | tr -d '\r\n' | base64 -d > "js/百忙无果.js"
+          sed -i 's|^//{"key":"drpy_js_百忙无果"|{"key":"drpy_js_百忙无果"|' config1.json
+          wc -c "js/百忙无果.js" config1.json
+          grep -c '^//{"key":"drpy_js_百忙无果"' config1.json || true
+      - name: Commit
+        run: |
+          git config user.name "sync-bot"
+          git config user.email "bot@users.noreply.github.com"
+          rm -f b64_1.txt b64_2.txt b64_3.txt b64_4.txt
+          git add -A
+          git commit -m "fix: mgtv search api + uncomment [skip ci]" || echo "no-change"
+          git push
