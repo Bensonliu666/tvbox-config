@@ -1,8 +1,5 @@
 name: tmp-sync-config1
-on:
-  push:
-    paths:
-      - '.github/workflows/tmp-sync-config1.yml'
+on: push
 permissions:
   contents: write
 jobs:
@@ -10,12 +7,12 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Fetch config1.json
+      - name: Fetch config1
         run: curl -fsSL "https://aka.doubaocdn.com/s/rDfPjkkqMA" -o config1.json
-      - name: Commit and push
+      - name: Commit
         run: |
           git config user.name "sync-bot"
           git config user.email "bot@users.noreply.github.com"
           git add config1.json
-          git commit -m "chore: update config1.json" || echo "no change"
+          git commit -m "chore: update config1.json [skip ci]" || echo "no change"
           git push
