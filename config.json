@@ -264,6 +264,7 @@
 
 //py
 {"key":"GZYS","name":"🎬┃瓜子影视┃PY","type":3,"api":"./PY/GZYS.py","searchable":1,"quickSearch":1,"filterable":0,"changeable":1},
+{"key":"huayi2","name":"📺┃华谊直连┃PY","type":3,"api":"./PY/华谊直连.py","searchable":1,"quickSearch":1,"filterable":0,"changeable":1},
 {"key":"Czsapp","name":"🎬┃厂长┃PY","type":3,"api":"./PY/Czsapp.py","searchable":1,"quickSearch":1,"filterable":0,"changeable":1},
 {"key":"Didahd","name":"🎬┃嘀嗒影视┃PY","type":3,"api":"./PY/Didahd.py","searchable":1,"quickSearch":1,"filterable":0,"changeable":1},
 {"key":"华数","name":"🎬┃华数┃PY","type":3,"api":"./PY/华数.py","searchable":1,"quickSearch":1,"filterable":0,"changeable":1},
