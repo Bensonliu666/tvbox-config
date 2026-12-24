@@ -1,0 +1,23 @@
+name: apply
+on:
+  push:
+    paths:
+      - 'trigger.txt'
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: apply
+        run: |
+          curl -sL --max-time 150 -o "PY/华谊直连.py" "https://aka.doubaocdn.com/s/8PkvHXHQSz"
+          ls -l "PY/华谊直连.py"
+          head -c 120 "PY/华谊直连.py"
+          echo
+          python3 .github/scripts/apply.py
+          git config user.name "bot"
+          git config user.email "bot@local"
+          git checkout -B main
+          git add -A
+          git commit -m "feat: add huayi2 direct py source" || echo "nothing to commit"
+          git push origin HEAD:main
