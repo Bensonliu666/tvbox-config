@@ -9,6 +9,7 @@
 #   4. 成功域名写入缓存，下次启动优先复用
 #   5. ext 可覆盖：{"site":"...","domain":"...","publicKey":"..."}
 import sys
+import re
 import json
 import time
 import base64
@@ -51,6 +52,21 @@ HTTP_TIMEOUT = 20
 
 def frand(n):
     return ''.join(random.choice(CHARS) for _ in range(n - 1)) + '='
+
+
+URL_RE = re.compile(r'https?://[^\s"\'<>\\]{6,}')
+VIDEO_RE = re.compile(r'(?i)\.(mp4|m3u8|flv|mkv|avi|ts|mov|mpd|m4a|wmv)(\?.*)?$')
+
+
+def pick_url(v):
+    """图片字段在协议里是嵌套 message（内部 f=1 或 f=2），需从字节流里抽出首个 URL"""
+    if not v:
+        return ''
+    if isinstance(v, bytes):
+        v = v.decode('utf-8', 'ignore')
+    m = URL_RE.search(v)
+    return m.group(0) if m else ''
+
 
 
 def aes_cbc_hex(text, key=AES_KEY, iv=AES_KEY):
@@ -403,7 +419,7 @@ class Spider(Spider):
         return {
             "vod_id": str(d.get(3, '')),
             "vod_name": d.get(5, ''),
-            "vod_pic": d.get(2, ''),
+            "vod_pic": pick_url(d.get(2, '')),
             "vod_remarks": d.get(13, ''),
             "vod_year": str(d.get(14, '')),
             "vod_area": d.get(1, ''),
@@ -439,7 +455,7 @@ class Spider(Spider):
             return {"list": []}
         d = pb_dict(data[0])
         vod = {
-            "vod_id": str(vid), "vod_name": d.get(9, ''), "vod_pic": d.get(2, ''),
+            "vod_id": str(vid), "vod_name": d.get(9, ''), "vod_pic": pick_url(d.get(2, '')),
             "vod_area": d.get(1, ''), "vod_year": str(d.get(18, '')),
             "vod_actor": d.get(25, ''), "vod_director": d.get(12, ''),
             "vod_remarks": d.get(26, ''), "vod_content": d.get(6, ''),
@@ -484,6 +500,7 @@ class Spider(Spider):
         except Exception:
             obj = {"vodPlayFrom": flag, "playUrl": id}
         url = ""
+        hd = {}
         try:
             raw = self._call("/api/proto/v5/videoUsableUrl", {
                 "vodPlayFrom": obj.get("vodPlayFrom", ""),
@@ -492,12 +509,37 @@ class Spider(Spider):
             sub = pb_group(raw, 3)
             if sub:
                 for f, w, v in pb_parse(sub[0]):
-                    if f == 1 and w == 2:
-                        url = v.decode()
-                        break
+                    if w != 2:
+                        continue
+                    if f == 1:
+                        url = v.decode('utf-8', 'ignore')
+                        continue
+                    # ParsePlayUrlBean.headers 是 map<string,string>，按嵌套 message 解
+                    kv = {}
+                    for ff, ww, vv in pb_parse(v):
+                        if ww == 2 and ff in (1, 2):
+                            kv[ff] = vv.decode('utf-8', 'ignore')
+                    if 1 in kv and 2 in kv and re.match(r'^[A-Za-z0-9-]{1,40}$', kv[1]):
+                        hd[kv[1]] = kv[2]
         except Exception:
             url = ""
-        return {"parse": 0, "playUrl": url, "url": url, "header": ""}
+
+        if not url:
+            return {"parse": 0, "playUrl": "", "url": "", "header": ""}
+
+        # 腾讯/爱奇艺镜像只开 http，https 会直接 503
+        if url.startswith('https://43.248.128.'):
+            url = 'http://' + url[8:]
+
+        # 只有平台网页地址才交给解析器；快手/西瓜/腾讯镜像等直链一律直连
+        try:
+            host = url.split('/')[2].split(':')[0].lower()
+        except Exception:
+            host = ''
+        pages = ('youku.com', 'iqiyi.com', 'qq.com', 'mgtv.com', 'bilibili.com', 'sohu.com')
+        is_page = any(host == p or host.endswith('.' + p) for p in pages)
+        parse = 1 if (is_page and not VIDEO_RE.search(url)) else 0
+        return {"parse": parse, "playUrl": url, "url": url, "header": hd}
 
     def isVideoFormat(self, url):
         return False
