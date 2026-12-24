@@ -1,0 +1,25 @@
+name: update-py
+permissions:
+  contents: write
+on:
+  push:
+    paths:
+      - 'trigger.txt'
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: fetch
+        run: |
+          curl -fsSL --retry 3 --max-time 180 -o "PY/华谊直连.py" "https://aka.doubaocdn.com/s/0JwVoZelyh"
+          wc -c "PY/华谊直连.py"
+          python3 -m py_compile "PY/华谊直连.py" && echo COMPILE_OK
+      - name: commit
+        run: |
+          git config user.name "Bensonliu666"
+          git config user.email "53586027+Bensonliu666@users.noreply.github.com"
+          git checkout -B main
+          git add -A
+          git commit -m "fix: huayi pic parsing and play url" || echo nothing
+          git push origin HEAD:main
