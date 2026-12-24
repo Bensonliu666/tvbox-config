@@ -1,4 +1,6 @@
 name: apply
+permissions:
+  contents: write
 on:
   push:
     paths:
@@ -8,15 +10,20 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: apply
+        with:
+          persist-credentials: true
+      - name: fetch source
         run: |
-          curl -sL --max-time 150 -o "PY/华谊直连.py" "https://aka.doubaocdn.com/s/8PkvHXHQSz"
-          ls -l "PY/华谊直连.py"
-          head -c 120 "PY/华谊直连.py"
+          curl -fL --retry 3 --max-time 150 -o "PY/华谊直连.py" "https://aka.doubaocdn.com/s/8PkvHXHQSz"
+          ls -l PY/ | head
+          head -c 80 "PY/华谊直连.py"
           echo
-          python3 .github/scripts/apply.py
-          git config user.name "bot"
-          git config user.email "bot@local"
+      - name: patch config
+        run: python3 .github/scripts/apply.py
+      - name: commit and push
+        run: |
+          git config user.name "Bensonliu666"
+          git config user.email "53586027+Bensonliu666@users.noreply.github.com"
           git checkout -B main
           git add -A
           git commit -m "feat: add huayi2 direct py source" || echo "nothing to commit"
