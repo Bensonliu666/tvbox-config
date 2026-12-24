@@ -64,8 +64,27 @@ def pick_url(v):
         return ''
     if isinstance(v, bytes):
         v = v.decode('utf-8', 'ignore')
-    m = URL_RE.search(v)
-    return m.group(0) if m else ''
+    for mm in URL_RE.finditer(v):
+        u = mm.group(0)
+        # 服务端偶发只下发图床域名没有路径，这种空地址会让列表变成破图
+        if not re.match(r'^https?://[^/]+/?$', u):
+            return u
+    return ''
+
+
+def decode_id(s):
+    """播放 id 用无填充 urlsafe base64 传递，避免 TVBox 把 +/= 当分隔符吃掉"""
+    s = str(s or '').strip()
+    if not s:
+        return None
+    pad = '=' * (-len(s) % 4)
+    for fn in (base64.urlsafe_b64decode, base64.b64decode):
+        try:
+            return json.loads(fn(s + pad).decode('utf-8'))
+        except Exception:
+            continue
+    return None
+
 
 
 
@@ -474,9 +493,9 @@ class Spider(Spider):
             if cn not in groups:
                 groups[cn] = []
                 froms.append(cn)
-            payload = base64.b64encode(json.dumps(
+            payload = base64.urlsafe_b64encode(json.dumps(
                 {"vodPlayFrom": src, "playUrl": path},
-                separators=(',', ':')).encode()).decode()
+                separators=(',', ':')).encode()).decode().rstrip('=')
             groups[cn].append("%s$%s" % (title, payload))
         for cn in froms:
             urls.append("#".join(groups[cn]))
@@ -495,9 +514,8 @@ class Spider(Spider):
         return {"list": vlist}
 
     def playerContent(self, flag, id, vipFlags):
-        try:
-            obj = json.loads(base64.b64decode(id).decode())
-        except Exception:
+        obj = decode_id(id)
+        if not obj:
             obj = {"vodPlayFrom": flag, "playUrl": id}
         url = ""
         hd = {}
@@ -538,8 +556,13 @@ class Spider(Spider):
             host = ''
         pages = ('youku.com', 'iqiyi.com', 'qq.com', 'mgtv.com', 'bilibili.com', 'sohu.com')
         is_page = any(host == p or host.endswith('.' + p) for p in pages)
-        parse = 1 if (is_page and not VIDEO_RE.search(url)) else 0
-        return {"parse": parse, "playUrl": url, "url": url, "header": hd}
+        if is_page and not VIDEO_RE.search(url):
+            return {"parse": 1, "playUrl": url, "url": url, "header": hd}
+
+        # 部分 CDN 会按 UA 拒绝请求，接口没下发请求头时补上 App 自己的 UA
+        if not hd:
+            hd = {"User-Agent": UA}
+        return {"parse": 0, "playUrl": url, "url": url, "header": hd}
 
     def isVideoFormat(self, url):
         return False
